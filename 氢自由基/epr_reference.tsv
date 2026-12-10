@@ -1,0 +1,12 @@
+#id	aN_gauss	aH_gauss	solvent	note	use_in_fit
+# Measured isotropic couplings of nitroxides in water, used (1) directly for the simulated spectra of these radicals
+# and of their deuterium analogues, and (2) to calibrate the computed nitrogen coupling of the other nitroxides
+# (only the lines with "yes" in the last column).
+# aH is the coupling of the beta hydrogens (or of the N-H hydrogens for h2no); "-" if there is none.
+# The values are the commonly quoted ones and should be replaced by the authors' own measurements where available.
+dmpoH	16.6	22.5	water	DMPO-H: a(N) = 16.6 G, a(H) = 22.5 G (2 H); e.g. Buettner, Free Radic. Biol. Med. 3, 259 (1987)	yes
+tempo	17.3	-	water	TEMPO	yes
+tempol	17.1	-	water	4-hydroxy-TEMPO	yes
+tempone	16.0	-	water	4-oxo-TEMPO	yes
+dtbn	17.2	-	water	di-tert-butyl nitroxide	yes
+h2no	11.9	11.9	water	aminoxyl H2NO: a(N) = a(H) = 11.9 G (2 H); its nitrogen inverts with a large amplitude, so it is not used for the fit	no

@@ -1,0 +1,293 @@
+#id	category	acceptor	products	kind	square	ref_E	ref_BDFE_gas	ref_EA	ref_pKP	ref_EP	ref_pKPp	label	note
+ref_h2	ref	h	h2	half_h2			48.59					½H₂ → H（检验）	check of the method: 1/2 H2 -> H, tabulated 48.59
+rad_ho2	ref	ho2	h2o2	add	ho2__m,h2o2__p	1.46		0.75	11.6			HO₂• → H₂O₂	Agarwal 2022: 86.5 kcal/mol in water
+rad_oh	ref	oh	h2o	add	oh__m,h2o__p	2.73		1.9	14			HO• → H₂O	E(HO,H+/H2O) = 2.73 V; water as liquid
+rad_ch3	ref	ch3	ch4	add	ch3__m,ch4__p		96.8					•CH₃ → CH₄	
+rad_c2h5	ref	c2h5	c2h6	add	c2h5__m,c2h6__p		92.9					乙基 → 乙烷	
+rad_c2h3	ref	c2h3	c2h4	add	c2h3__m,c2h4__p		102.5					乙烯基 → 乙烯	
+rad_ch2oh	ref	ch2oh	ch3oh	add	ch2oh__m,ch3oh__p							•CH₂OH → CH₃OH	
+rad_hoco	ref	hoco	hcooh	add	hoco__m,hcooh__p							HOCO• → HCOOH	
+rad_hco	ref	hco	ch2o	add	hco__m,ch2o__p							HCO• → CH₂O	
+rad_h2no	ref	h2no	nh2oh	add	h2no__m,nh2oh__p	0.9						H₂NO• → NH₂OH	Agarwal 2022: 73.6 kcal/mol in water
+rad_n2h3	ref	n2h3	n2h4	add	n2h3__m,n2h4__p	1.12	72.6					N₂H₃• → N₂H₄	
+rad_n2h	ref	n2h	n2h2	add	n2h__m,n2h2__p		52.6					N₂H• → N₂H₂	
+rad_nh2	ref	nh2	nh3	add	nh2__m,nh3__p		100.3					•NH₂ → NH₃	
+rad_no2	ref	no2	hono	add	no2__m,hono__p	1.24		1.04	3.3			NO₂• → HONO	from E(NO2/NO2-) = 1.04 V and pKa 3.3
+rad_pho	ref	pho	phenol	add	pho__m,phenol__p			0.79	10			苯氧自由基 → 苯酚	phenol O-H in water about 88-90 kcal/mol
+rad_sq	ref	sq	hq	add	sq__m,hq__p			0.36	9.85			半醌 → 对苯二酚	
+rad_tempo	ref	tempo	tempoH	add	tempo__m,tempoH__p	0.55						TEMPO → TEMPO–H	measured 63-66 kcal/mol in four solvents
+rad_dmpoH	ref	dmpoH	dmpoH2	add	dmpoH__m,dmpoH2__p							DMPO–H → 羟胺（第二个氢）	local value 67.1 kcal/mol
+o2	O2	o2	ho2	add	o2__m,ho2__p	0.1		-0.18	4.8			O₂ → HO₂•	O2 at 1 M in water; -0.07 V with O2 gas as standard state
+h2o2	O2	h2o2	oh,h2o	cleave		0.8						H₂O₂ → HO• + H₂O	breaks O-O
+tbuooh	O2	tbuooh	tbuo,h2o	cleave								叔丁基过氧化氢 → tBuO• + H₂O	breaks O-O
+hso5	O2	hso5	so4rad,h2o	cleave								过一硫酸根 HSO₅⁻ → SO₄•⁻ + H₂O	anion, lower accuracy; breaks O-O
+co2	CO2	co2	hoco	add	co2__m,hoco__p	-1.82		-1.9	1.4			CO₂ → HOCO•	from E(CO2/CO2.-) = -1.90 V and pKa 1.4
+co	CO2	co	hco	add	co__m,hco__p							CO → HCO•	
+hcooh	CO2	hcooh	hcoh2	add	hcooh__m,hcoh2__p							甲酸 → HC•(OH)₂	
+ch2o_O	CO2	ch2o	ch2oh	add	ch2o__m,ch2oh__p	-1.18		-1.81	10.7			甲醛 → •CH₂OH	measured for hydrated formaldehyde; free CH2O is about 0.2 V easier
+ch2o_C	CO2	ch2o	ch3o	add	ch2o__m,ch3o__p							甲醛 → CH₃O•	
+ketene	CO2	ketene	acetyl	add	ketene__m,acetyl__p							乙烯酮 → 乙酰基 CH₃C•=O	
+glyoxal	CO2	glyoxal	glyoxalH	add	glyoxal__m,glyoxalH__p							乙二醛 → HOC•H–CHO	
+glyoxylic	CO2	glyoxylic	glyoxylicH	add	glyoxylic__m,glyoxylicH__p							乙醛酸 → HOC•H–COOH	
+oxalic	CO2	oxalic	oxalicH	add	oxalic__m,oxalicH__p							草酸 → HOOC–C•(OH)₂	
+acetald	CO2	acetald	acetaldH	add	acetald__m,acetaldH__p	-1.25		-1.93	11.5			乙醛 → CH₃C•HOH	
+acoh	CO2	acoh	acohH	add	acoh__m,acohH__p							乙酸 → CH₃C•(OH)₂	
+eo	CO2	eo	eoH	add	eo__m,eoH__p							环氧乙烷 → •CH₂CH₂OH（开环）	
+hno3_add	NOx	hno3	hno3H	add	hno3__m,hno3H__p							硝酸 → (HO)₂N–O•	
+hno3_diss	NOx	hno3	no2,h2o	cleave		0.63						硝酸 → NO₂• + H₂O	breaks N-O; from standard potentials (nitrate, pH 0)
+no3_add	NOx	no3	no3H	add								硝酸根 → HNO₃•⁻	anion, lower accuracy
+hono_add	NOx	hono	honoH	add	hono__m,honoH__p							亚硝酸 → •N(OH)₂	
+hono_diss	NOx	hono	no,h2o	cleave		1						亚硝酸 → NO• + H₂O	breaks N-O; from standard potentials
+no2m_N	NOx	no2m	no2mHN	add								亚硝酸根 → HN(O•)O⁻	anion, lower accuracy
+no2m_O	NOx	no2m	no2mHO	add								亚硝酸根 → HO–N•–O⁻	anion, lower accuracy
+no	NOx	no	hno	add	no__m,hno__p	-0.15						NO• → HNO	IUPAC 2015
+hno_N	NOx	hno	h2no	add	hno__m,h2no__p	0.52						HNO → H₂NO•	
+hno_O	NOx	hno	hnoh	add	hno__m,hnoh__p							HNO → HN•OH	
+nh2oh	NOx	nh2oh	nh2,h2o	cleave								羟胺 → •NH₂ + H₂O	breaks N-O
+n2o	NOx	n2o	n2,oh	cleave								N₂O → N₂ + HO•	breaks N-O
+n2	NOx	n2	n2h	add	n2__m,n2h__p							N₂ → N₂H•	Agarwal 2022, derived: about -5 kcal/mol in the gas phase
+n2h2	NOx	n2h2	n2h3	add	n2h2__m,n2h3__p		35.6					HN=NH → N₂H₃•	
+n2h4	NOx	n2h4	nh3,nh2	cleave								肼 → NH₃ + •NH₂	breaks N-N
+hcn_C	CN	hcn	h2cn	add	hcn__m,h2cn__p							HCN → H₂C=N•	
+hcn_N	CN	hcn	hcnh	add	hcn__m,hcnh__p							HCN → HC•=NH	
+mecn_C	CN	mecn	mecnHC	add	mecn__m,mecnHC__p							乙腈 → CH₃CH=N•	
+mecn_N	CN	mecn	mecnHN	add	mecn__m,mecnHN__p							乙腈 → CH₃C•=NH	
+phcn	CN	phcn	phcnH	add	phcn__m,phcnH__p							苯甲腈 → PhCH=N•	
+ch2nh_N	CN	ch2nh	ch2nh2	add	ch2nh__m,ch2nh2__p							甲亚胺 → •CH₂NH₂	
+ch2nh_C	CN	ch2nh	ch3nh	add	ch2nh__m,ch3nh__p							甲亚胺 → CH₃NH•	
+imine	CN	imine	imineH	add	imine__m,imineH__p							N-亚苄基苯胺 → PhC•H–NHPh	
+oxime	CN	oxime	oximeH	add	oxime__m,oximeH__p							丙酮肟 → (CH₃)₂C•–NHOH	
+azobenzene	CN	azobenzene	azoH	add	azobenzene__m,azoH__p							偶氮苯 → PhN•–NHPh	
+c2h4	CC	c2h4	c2h5	add	c2h4__m,c2h5__p	-0.89	29.8					乙烯 → 乙基	gas value with the full entropy; 28.0 in the convention of Agarwal 2022
+propene	CC	propene	iPr	add	propene__m,iPr__p							丙烯 → 2-丙基	
+isobutene	CC	isobutene	tBu	add	isobutene__m,tBu__p							异丁烯 → 叔丁基	
+butadiene	CC	butadiene	meallyl	add	butadiene__m,meallyl__p							1,3-丁二烯 → 1-甲基烯丙基	
+cyclohexene	CC	cyclohexene	cHex	add	cyclohexene__m,cHex__p							环己烯 → 环己基	
+styrene	CC	styrene	styreneH	add	styrene__m,styreneH__p							苯乙烯 → 1-苯乙基	
+amestyrene	CC	amestyrene	cumyl	add	amestyrene__m,cumyl__p							α-甲基苯乙烯 → 枯基	
+acrylonitrile	CC	acrylonitrile	anH	add	acrylonitrile__m,anH__p							丙烯腈 → CH₃C•HCN	
+meacrylate	CC	meacrylate	maH	add	meacrylate__m,maH__p							丙烯酸甲酯 → CH₃C•HCO₂Me	
+acrylic	CC	acrylic	aaH	add	acrylic__m,aaH__p							丙烯酸 → CH₃C•HCOOH	
+acrolein_C	CC	acrolein	acroleinHC	add	acrolein__m,acroleinHC__p							丙烯醛 → CH₃C•HCHO	
+acrolein_O	CC	acrolein	acroleinHO	add	acrolein__m,acroleinHO__p							丙烯醛 → CH₂=CH–C•HOH	
+mvk_C	CC	mvk	mvkHC	add	mvk__m,mvkHC__p							甲基乙烯基酮 → CH₃C•HC(O)CH₃	
+mvk_O	CC	mvk	mvkHO	add	mvk__m,mvkHO__p							甲基乙烯基酮 → CH₂=CH–C•(OH)CH₃	
+chexenone_C	CC	chexenone	chexenoneHC	add	chexenone__m,chexenoneHC__p							2-环己烯酮 → α-羰基自由基	
+chexenone_O	CC	chexenone	chexenoneHO	add	chexenone__m,chexenoneHO__p							2-环己烯酮 → 羟基烯丙基自由基	
+fumaric	CC	fumaric	succinyl	add	fumaric__m,succinyl__p							富马酸 → 琥珀酸基自由基	
+maleican	CC	maleican	succanyl	add	maleican__m,succanyl__p							马来酸酐 → 琥珀酸酐基自由基	
+vinylacetate	CC	vinylacetate	vaH	add	vinylacetate__m,vaH__p							乙酸乙烯酯 → CH₃C•H–OAc	
+tce	CC	tce	tceH	add	tce__m,tceH__p							三氯乙烯 → •CCl₂–CH₂Cl	
+c2h2	CC	c2h2	c2h3	add	c2h2__m,c2h3__p		29.9					乙炔 → 乙烯基	
+propyne	CC	propyne	propenyl	add	propyne__m,propenyl__p							丙炔 → CH₃C•=CH₂	
+phacetylene	CC	phacetylene	styryl	add	phacetylene__m,styryl__p							苯乙炔 → PhC•=CH₂	
+acetone	CO	acetone	acetoneH	add	acetone__m,acetoneH__p	-1.39		-2.1	12			丙酮 → (CH₃)₂C•OH	
+chexanone	CO	chexanone	chexanoneH	add	chexanone__m,chexanoneH__p							环己酮 → 羰游基自由基	
+pyruvic	CO	pyruvic	pyruvicH	add	pyruvic__m,pyruvicH__p							丙酮酸 → CH₃C•(OH)COOH	
+levulinic	CO	levulinic	levulinicH	add	levulinic__m,levulinicH__p							乙酰丙酸 → 酮羰游基	
+meformate	CO	meformate	meformateH	add	meformate__m,meformateH__p							甲酸甲酯 → HC•(OH)OCH₃	
+meacetate	CO	meacetate	meacetateH	add	meacetate__m,meacetateH__p							乙酸甲酯 → CH₃C•(OH)OCH₃	
+formamide	CO	formamide	formamideH	add	formamide__m,formamideH__p							甲酰胺 → HC•(OH)NH₂	
+acetamide	CO	acetamide	acetamideH	add	acetamide__m,acetamideH__p							乙酰胺 → CH₃C•(OH)NH₂	
+dmf	CO	dmf	dmfH	add	dmf__m,dmfH__p							DMF → HC•(OH)N(CH₃)₂	
+urea	CO	urea	ureaH	add	urea__m,ureaH__p							尿素 → (H₂N)₂C•OH	
+furfural	CO	furfural	furfuralH	add	furfural__m,furfuralH__p							糠醛 → 羟基糠基自由基	
+hmf	CO	hmf	hmfH	add	hmf__m,hmfH__p							5-羟甲基糠醛 → 羰游基自由基	
+benzaldehyde	CO	benzaldehyde	benzaldehydeH	add	benzaldehyde__m,benzaldehydeH__p							苯甲醛 → PhC•HOH	
+acetophenone	CO	acetophenone	acetophenoneH	add	acetophenone__m,acetophenoneH__p							苯乙酮 → PhC•(OH)CH₃	
+benzophenone	CO	benzophenone	benzophenoneH	add	benzophenone__m,benzophenoneH__p							二苯甲酮 → Ph₂C•OH	
+benzoic	CO	benzoic	benzoicH	add	benzoic__m,benzoicH__p							苯甲酸 → PhC•(OH)₂	
+vanillin	CO	vanillin	vanillinH	add	vanillin__m,vanillinH__p							香草醛 → 羰游基自由基	
+cinnamald	CO	cinnamald	cinnamaldH	add	cinnamald__m,cinnamaldH__p							肉桂醛 → PhCH=CH–C•HOH	
+benzene	Ar	benzene	chd	add	benzene__m,chd__p	-1.51	13.8					苯 → 环己二烯基	gas value in the convention of Agarwal 2022
+toluene	Ar	toluene	tolueneH	add	toluene__m,tolueneH__p							甲苯 → 对位加氢自由基	
+phenol	Ar	phenol	phenolH	add	phenol__m,phenolH__p							苯酚 → 对位加氢自由基	
+aniline	Ar	aniline	anilineH	add	aniline__m,anilineH__p							苯胺 → 对位加氢自由基	
+naphthalene	Ar	naphthalene	naphH	add	naphthalene__m,naphH__p							萘 → 1-氢萘基	
+anthracene	Ar	anthracene	anthH	add	anthracene__m,anthH__p							蒽 → 9-氢蒽基	
+furan	Ar	furan	furanH	add	furan__m,furanH__p							呋喃 → 2-氢呋喃基	
+thiophene	Ar	thiophene	thiopheneH	add	thiophene__m,thiopheneH__p							噻吩 → 2-氢噻吩基	
+pyrrole	Ar	pyrrole	pyrroleH	add	pyrrole__m,pyrroleH__p							吡咯 → 2-氢吡咯基	
+indole	Ar	indole	indoleH	add	indole__m,indoleH__p							吲哚 → 2-氢吲哚基	
+pyridine_N	Het	pyridine	pyHN	add	pyridine__m,pyHN__p							吡啶 → N–H 吡啶基自由基	
+pyridine_C4	Het	pyridine	pyHC4	add	pyridine__m,pyHC4__p							吡啶 → C4–H 加合自由基	
+pyridine_C2	Het	pyridine	pyHC2	add	pyridine__m,pyHC2__p							吡啶 → C2–H 加合自由基	
+pyridinium_C4	Het	pyridinium	pyH2C4	add								吡啶鎓 → 1,4-二氢吡啶自由基阳离子	cation
+pyridinium_C2	Het	pyridinium	pyH2C2	add								吡啶鎓 → 1,2-二氢吡啶自由基阳离子	cation
+mepyridinium	Het	mepyridinium	mepyH	add								N-甲基吡啶鎓 → C4–H 自由基阳离子	cation
+mna	Het	mna	mnaH	add		-1.13						1-甲基烟酰胺（NAD⁺ 模型）→ C4–H 自由基阳离子	cation; reference is NAD+/NADH.+ (Agarwal 2022)
+cnpyridine	Het	cnpyridine	cnpyH	add	cnpyridine__m,cnpyH__p							4-氰基吡啶 → N–H 自由基	
+pyrazine_N	Het	pyrazine	pzH	add	pyrazine__m,pzH__p							吡嗪 → N–H 吡嗪基自由基	
+pyrazinium	Het	pyrazinium	pzH2	add								吡嗪鎓 → 1,4-二氢吡嗪自由基阳离子	cation
+pyrimidine	Het	pyrimidine	pymH	add	pyrimidine__m,pymH__p							嘧啶 → N–H 自由基	
+pyridazine	Het	pyridazine	pydH	add	pyridazine__m,pydH__p							哒嗪 → N–H 自由基	
+quinoline_N	Het	quinoline	quinHN	add	quinoline__m,quinHN__p							喹啉 → N–H 自由基	
+quinoline_C2	Het	quinoline	quinHC2	add	quinoline__m,quinHC2__p							喹啉 → C2–H 加合自由基	
+quinolinium	Het	quinolinium	quinH2	add								喹啉鎓 → 1,4-二氢喹啉自由基阳离子	cation
+quinoxaline	Het	quinoxaline	quinoxH	add	quinoxaline__m,quinoxH__p							喹喔啉 → N–H 自由基	
+phenazine	Het	phenazine	phenazineH	add	phenazine__m,phenazineH__p							吩嗪 → N–H 自由基	
+nitromethane	NO	nitromethane	nitromethaneH	add	nitromethane__m,nitromethaneH__p							硝基甲烷 → CH₃N(OH)O•	
+nitrobenzene	NO	nitrobenzene	nitrobenzeneH	add	nitrobenzene__m,nitrobenzeneH__p							硝基苯 → PhN(OH)O•	
+nitrosobenzene_N	NO	nitrosobenzene	phnhoN	add	nitrosobenzene__m,phnhoN__p							亚硝基苯 → PhNH–O•	
+nitrosobenzene_O	NO	nitrosobenzene	phnhoO	add	nitrosobenzene__m,phnhoO__p							亚硝基苯 → PhN•–OH	
+mnp	NO	mnp	mnpH	add	mnp__m,mnpH__p							MNP（亚硝基捕获剂）→ tBuNH–O•	
+dmpo	NO	dmpo	dmpoH	add	dmpo__m,dmpoH__p							DMPO → DMPO–H	local value 46.7 kcal/mol, -0.27 V
+pbn	NO	pbn	pbnH	add	pbn__m,pbnH__p							PBN → PBN–H	
+pyno_add	NO	pyno	pynoH	add	pyno__m,pynoH__p							吡啶 N-氧化物 → N–OH 自由基	
+pyno_diss	NO	pyno	pyridine,oh	cleave								吡啶 N-氧化物 → 吡啶 + HO•	breaks N-O
+tmao	NO	tmao	tma,oh	cleave								三甲胺 N-氧化物 → N(CH₃)₃ + HO•	breaks N-O
+bq	Q	bq	sq	add	bq__m,sq__p	0.34		0.1	4.1			对苯醌 → 半醌	from E(Q/Q.-) = 0.10 V and pKa 4.1
+nq	Q	nq	nqH	add	nq__m,nqH__p							1,4-萘醌 → 半醌	
+aq	Q	aq	aqH	add	aq__m,aqH__p							蒽醌 → 半醌	
+dq	Q	dq	dqH	add	dq__m,dqH__p							杜醌 → 半醌	
+so2	SX	so2	hoso	add	so2__m,hoso__p							SO₂ → HOSO•	
+dmso	SX	dmso	dms,oh	cleave								DMSO → 二甲硫醚 + HO•	breaks S-O
+dmds	SX	dmds	mesh,mes	cleave								二甲基二硫 → CH₃SH + CH₃S•	breaks S-S
+ccl4	SX	ccl4	ccl3,hcl	cleave								CCl₄ → •CCl₃ + HCl	breaks C-Cl; HCl as dissolved ions at pH 0
+chcl3	SX	chcl3	chcl2,hcl	cleave								CHCl₃ → •CHCl₂ + HCl	breaks C-Cl
+clacoh	SX	clacoh	ch2cooh,hcl	cleave								氯乙酸 → •CH₂COOH + HCl	breaks C-Cl
+bncl	SX	bncl	benzyl,hcl	cleave								氯化苄 → 苄基 + HCl	breaks C-Cl
+phcl_diss	SX	phcl	phenyl,hcl	cleave								氯苯 → 苯基 + HCl	breaks C-Cl
+phcl_add	SX	phcl	phclH	add	phcl__m,phclH__p							氯苯 → 对位加氢自由基	
+clphenol	SX	clphenol	hophenyl,hcl	cleave								4-氯苯酚 → 4-羟基苯基 + HCl	breaks C-Cl
+rad_mephO	ref	mephO	cresol	add	mephO__m,cresol__p	1.29						4-甲基苯氧自由基 → 对甲酚	
+rad_meophO	ref	meophO	meophenol	add	meophO__m,meophenol__p	1.14						4-甲氧基苯氧自由基 → 4-甲氧基苯酚	
+rad_no2phO	ref	no2phO	nitrophenol	add	no2phO__m,nitrophenol__p	1.64		1.22	7.1			4-硝基苯氧自由基 → 4-硝基苯酚	
+rad_clphO	ref	clphO	clphenol	add	clphO__m,clphenol__p	1.36						4-氯苯氧自由基 → 4-氯苯酚	
+rad_cnphO	ref	cnphO	cnphenol	add	cnphO__m,cnphenol__p	1.59						4-氰基苯氧自由基 → 4-氰基苯酚	
+rad_nh2phO	ref	nh2phO	aminophenol	add	nh2phO__m,aminophenol__p	0.833						4-氨基苯氧自由基 → 4-氨基苯酚	
+rad_1naphO	ref	naph1O	naphthol1	add	naph1O__m,naphthol1__p	1.14						1-萘氧自由基 → 1-萘酚	
+rad_2naphO	ref	naph2O	naphthol2	add	naph2O__m,naphthol2__p	1.26						2-萘氧自由基 → 2-萘酚	
+obq	Q	obq	osq	add	obq__m,osq__p	0.34						邻苯醌 → 邻半醌	
+rad_osq	ref	osq	catechol	add	osq__m,catechol__p	1.3						邻半醌 → 邻苯二酚	
+rad_hs	ref	hs	h2s	add	hs__m,h2s__p	1.56		1.15	7			HS• → H₂S	IUPAC 2015 gives 1.54 V
+rad_mes	ref	mes	mesh	add	mes__m,mesh__p	1.34		0.73	10.3			CH₃S• → CH₃SH	
+rad_hoets	ref	hoets	mercaptoethanol	add	hoets__m,mercaptoethanol__p	1.31						HOCH₂CH₂S• → 巯基乙醇	
+rad_cys	ref	cysS	cysteine	add	cysS__m,cysteine__p	1.25						半胱氨酸硫自由基 → 半胱氨酸	computed as the neutral, non-zwitterionic form
+rad_phs	ref	phs	thiophenol	add	phs__m,thiophenol__p	1.08		0.69	6.6			PhS• → 苯硫酚	
+rad_me2n	ref	me2n	me2nh	add	me2n__m,me2nh__p	1.67	86.4			1.27	6.8	(CH₃)₂N• → 二甲胺	
+rad_pyrrolidinyl	ref	pyrrolidinyl	pyrrolidine	add	pyrrolidinyl__m,pyrrolidine__p	1.59						吡咯烷基氮自由基 → 吡咯烷	
+rad_piperidinyl	ref	piperidinyl	piperidine	add	piperidinyl__m,piperidine__p	1.68						哌啶基氮自由基 → 哌啶	
+rad_ch3nh	ref	ch3nh	menh2	add	ch3nh__m,menh2__p		93.4					CH₃NH• → 甲胺	
+rad_phnh	ref	phnh	aniline	add	phnh__m,aniline__p	1.44				1.02	7.05	PhNH• → 苯胺	
+rad_ph2n	ref	ph2n	ph2nh	add	ph2n__m,ph2nh__p	1.2						Ph₂N• → 二苯胺	
+rad_pino	ref	pino	nhpi	add	pino__m,nhpi__p	1.6		1.2	6.3			PINO → NHPI	
+rad_ch3o	ref	ch3o	ch3oh	add	ch3o__m,ch3oh__p		96.4					CH₃O• → 甲醇（O–H）	
+rad_eto	ref	eto	etoh	add	eto__m,etoh__p		96.5					CH₃CH₂O• → 乙醇（O–H）	
+rad_ipro	ref	ipro	iproh	add	ipro__m,iproh__p		97.5					(CH₃)₂CHO• → 异丙醇（O–H）	
+rad_tbuo	ref	tbuo	tbuoh	add	tbuo__m,tbuoh__p		98.1					(CH₃)₃CO• → 叔丁醇（O–H）	
+rad_benzyl	ref	benzyl	toluene	add	benzyl__m,toluene__p		81.6					苄基 → 甲苯	
+rad_ipr	ref	iPr	propane	add	iPr__m,propane__p		90.4					2-丙基 → 丙烷	
+rad_tbu	ref	tBu	isobutane	add	tBu__m,isobutane__p		88.3					叔丁基 → 异丁烷	
+rad_cp	ref	cp	cpd	add	cp__m,cpd__p		73.2					环戊二烯基 → 环戊二烯	
+rad_chd	ref	chd	chd14	add	chd__m,chd14__p		67.8					环己二烯基 → 1,4-环己二烯	
+rad_phenyl	ref	phenyl	benzene	add	phenyl__m,benzene__p		104.7					苯基 → 苯	
+rad_asc	ref	ascrad	asc	add		0.684						抗坏血酸自由基阴离子 → 抗坏血酸根	anions on both sides
+rad_co2m	ref	co2m	formate	add		1.52						CO₂•⁻ → 甲酸根（C–H）	anions on both sides; IUPAC 2015
+rad_mna	ref	mnarad	mnared	add	mnarad__m,mnared__p	0.73						NAD• 模型 → NADH 模型（C4–H）	reference is NADH itself
+rad_nqH	ref	nqH	nqH2	add	nqH__m,nqH2__p							萘半醌 → 1,4-萘二酚	average of the two steps from 1,4-naphthoquinone measured: 61.5 kcal/mol
+rad_aqH	ref	aqH	aqH2	add	aqH__m,aqH2__p							蒽半醌 → 9,10-蒽二酚	average of the two steps from anthraquinone measured: 54.9 kcal/mol
+rad_dqH	ref	dqH	dqH2	add	dqH__m,dqH2__p	0.77						杜半醌 → 杜氢醌	average of the two steps measured: 62.4 kcal/mol
+scv_tba	scav	tbaC	tbuoh	add	tbaC__m,tbuoh__p							叔丁醇的 C–H：•CH₂C(CH₃)₂OH → 叔丁醇	
+scv_etoh	scav	acetaldH	etoh	add	acetaldH__m,etoh__p							乙醇的 α-C–H：CH₃C•HOH → 乙醇	
+scv_iproh	scav	acetoneH	iproh	add	acetoneH__m,iproh__p							异丙醇的 α-C–H：(CH₃)₂C•OH → 异丙醇	
+scv_eg	scav	egrad	eg	add	egrad__m,eg__p							乙二醇的 α-C–H	
+scv_dmso	scav	dmsoC	dmso	add	dmsoC__m,dmso__p							DMSO 的 C–H	
+scv_acetone	scav	acetonyl	acetone	add	acetonyl__m,acetone__p							丙酮的 C–H	
+scv_mecn	scav	ch2cn	mecn	add	ch2cn__m,mecn__p							乙腈的 C–H	
+scv_thf	scav	thf2yl	thf	add	thf2yl__m,thf__p							THF 的 α-C–H	
+scv_dioxane	scav	dioxanyl	dioxane	add	dioxanyl__m,dioxane__p							1,4-二氧六环的 C–H	
+scv_chcl3	scav	ccl3	chcl3	add	ccl3__m,chcl3__p							氯仿的 C–H	
+bmpo	NO	bmpo	bmpoH	add	bmpo__m,bmpoH__p							BMPO → BMPO–H	
+empo	NO	empo	empoH	add	empo__m,empoH__p							EMPO → EMPO–H	
+depmpo	NO	depmpo	depmpoH	add	depmpo__m,depmpoH__p							DEPMPO → DEPMPO–H	
+pobn	NO	pobn	pobnH	add	pobn__m,pobnH__p							POBN → POBN–H	
+dmpo_O	NO	dmpo	dmpoHO	add	dmpo__m,dmpoHO__p							DMPO → 在 O 上接氢的碳自由基	the other site, for comparison with carbon 2
+dmpoHp	NO	dmpoHplus	dmpoH2p	add								质子化的 DMPO → 羟胺自由基阳离子	cation
+rad_tempol	ref	tempol	tempolH	add	tempol__m,tempolH__p							TEMPOL → TEMPOL–H	
+rad_tempone	ref	tempone	temponeH	add	tempone__m,temponeH__p							4-oxo-TEMPO → 羟胺	measured 61-67 kcal/mol in organic solvents
+rad_dtbn	ref	dtbn	dtbnH	add	dtbn__m,dtbnH__p							二叔丁基氮氧自由基 → 羟胺	measured 64.7 kcal/mol in acetonitrile
+rad_ptio	ref	ptio	ptioH	add	ptio__m,ptioH__p							PTIO → PTIO–H	
+hncs_N	SYS	hncs	hncsHN	add	hncs__m,hncsHN__p							异硫氰酸 HNCS → H₂N–C•=S	
+hncs_S	SYS	hncs	hncsHS	add	hncs__m,hncsHS__p							HNCS → HN=C•–SH	
+hncs_C	SYS	hncs	hncsHC	add	hncs__m,hncsHC__p							HNCS → HN=CH–S•	
+scn_C	SYS	scn	scnH	add								SCN⁻ → •N=CH–S⁻	anion, lower accuracy
+hso4	SYS	hso4	so3rad,h2o	cleave								HSO₄⁻ → SO₃•⁻ + H₂O	anion; breaks S-O
+h2co3	SYS	h2co3	coh3	add	h2co3__m,coh3__p							碳酸 → •C(OH)₃	
+hco3	SYS	hco3	hco3H	add								碳酸氢根 → (HO)₂C•–O⁻	anion, lower accuracy
+h3po4	SYS	h3po4	poh4	add	h3po4__m,poh4__p							磷酸 → •P(OH)₄	
+clo4	SYS	clo4	clo3rad,h2o	hplus								ClO₄⁻ + H⁺ → ClO₃• + H₂O	anion; expected near 0 V if E(ClO4-/ClO3-) = 1.19 V and E(ClO3/ClO3-) = 2.38 V (the second value is to be verified, so it is not used as a reference)
+clo3	SYS	clo3	clo2rad,h2o	hplus		1.15						ClO₃⁻ + H⁺ → ClO₂• + H₂O	anion
+bro3	SX	bro3	bro2rad,h2o	hplus								BrO₃⁻ + H⁺ → BrO₂• + H₂O	anion
+no3_hplus	NOx	no3	no2,h2o	hplus		0.63						NO₃⁻ + H⁺ → NO₂• + H₂O	anion; reference from standard potentials
+no2m_hplus	NOx	no2m	no,h2o	hplus		1						NO₂⁻ + H⁺ → NO• + H₂O	anion; reference from standard potentials
+s2o8	O2	s2o8	so4rad,hso4	cleave		1.56						S₂O₈²⁻ → SO₄•⁻ + HSO₄⁻	dianion, low accuracy; reference from E = 1.44 V (IUPAC 2015) and pKa 1.99
+hocl	O2	hocl	oh,hcl	cleave								HOCl → HO• + HCl	breaks O-Cl
+peracetic	O2	peracetic	acoh,oh	cleave								过氧乙酸 → 乙酸 + HO•	breaks O-O
+nitrophenol	NO	nitrophenol	nitrophenolH	add	nitrophenol__m,nitrophenolH__p							4-硝基苯酚 → ArN(OH)O•	
+dcp	SX	dcp	dcpAr,hcl	cleave								2,4-二氯苯酚 → 芳基自由基 + HCl（对位）	breaks C-Cl
+tcaa	SX	tcaa	ccl2cooh,hcl	cleave								三氯乙酸 → •CCl₂COOH + HCl	breaks C-Cl
+pce_add	CC	pce	pceH	add	pce__m,pceH__p							四氯乙烯 → •CCl₂–CHCl₂	
+pce_diss	SX	pce	tcvinyl,hcl	cleave								四氯乙烯 → 三氯乙烯基 + HCl	breaks C-Cl
+dce	SX	dce	clethyl,hcl	cleave								1,2-二氯乙烷 → •CH₂CH₂Cl + HCl	breaks C-Cl
+dcm	SX	dcm	ch2cl,hcl	cleave								二氯甲烷 → •CH₂Cl + HCl	breaks C-Cl
+vinylcl	CC	vinylcl	vinylclH	add	vinylcl__m,vinylclH__p							氯乙烯 → CH₃C•HCl	
+phbr	SX	phbr	phenyl,hbr	cleave								溴苯 → 苯基 + HBr	breaks C-Br
+bnbr	SX	bnbr	benzyl,hbr	cleave								苄溴 → 苄基 + HBr	breaks C-Br
+chbr3	SX	chbr3	chbr2,hbr	cleave								溴仿 → •CHBr₂ + HBr	breaks C-Br
+tfa	SX	tfa	cf2cooh,hf	cleave								三氟乙酸 → •CF₂COOH + HF	breaks C-F
+hn3	NOx	hn3	n2,nh2	cleave								叠氮酸 → N₂ + •NH₂	breaks N-N
+hnco	CN	hnco	carbamoyl	add	hnco__m,carbamoyl__p							异氰酸 → H₂N–C•=O	
+crotonald_C	CC	crotonald	crotonaldHC	add	crotonald__m,crotonaldHC__p							巴豆醛 → CH₃CH₂C•HCHO	
+crotonald_O	CC	crotonald	crotonaldHO	add	crotonald__m,crotonaldHO__p							巴豆醛 → CH₃CH=CH–C•HOH	
+cinnamic	CC	cinnamic	cinnamicH	add	cinnamic__m,cinnamicH__p							肉桂酸 → PhC•H–CH₂COOH	
+muconic	CC	muconic	muconicH	add	muconic__m,muconicH__p							粘康酸 → 烯丙基型自由基	
+stilbene	CC	stilbene	stilbeneH	add	stilbene__m,stilbeneH__p							反式二苯乙烯 → 1,2-二苯乙基	
+dpe	CC	dpe	dpeH	add	dpe__m,dpeH__p							1,1-二苯乙烯 → Ph₂C•CH₃	
+tolane	CC	tolane	tolaneH	add	tolane__m,tolaneH__p							二苯乙炔 → PhC•=CHPh	
+nmm	CC	nmm	nmmH	add	nmm__m,nmmH__p							N-甲基马来酰亚胺 → 琥珀酰亚胺基自由基	
+dmfumarate	CC	dmfumarate	dmfumarateH	add	dmfumarate__m,dmfumarateH__p							富马酸二甲酯 → 琥珀酸二甲酯基自由基	
+mma	CC	mma	mmaH	add	mma__m,mmaH__p							甲基丙烯酸甲酯 → (CH₃)₂C•CO₂CH₃	
+acrylamide	CC	acrylamide	acrylamideH	add	acrylamide__m,acrylamideH__p							丙烯酰胺 → CH₃C•HCONH₂	
+isoprene	CC	isoprene	isopreneH	add	isoprene__m,isopreneH__p							异戊二烯 → 叔烯丙基自由基	
+eve	CC	eve	eveH	add	eve__m,eveH__p							乙基乙烯基醚 → CH₃C•H–OEt	
+glycolald	CO	glycolald	egrad	add	glycolald__m,egrad__p							乙醇醛 → HOCH₂C•HOH	
+propanal	CO	propanal	propanalH	add	propanal__m,propanalH__p							丙醛 → CH₃CH₂C•HOH	
+hydroxyacetone	CO	hydroxyacetone	hydroxyacetoneH	add	hydroxyacetone__m,hydroxyacetoneH__p							羟基丙酮 → 羰基加氢自由基	
+glyceraldehyde	CO	glyceraldehyde	glyceraldehydeH	add	glyceraldehyde__m,glyceraldehydeH__p							甘油醛 → 羰基加氢自由基	
+anisaldehyde	CO	anisaldehyde	anisaldehydeH	add	anisaldehyde__m,anisaldehydeH__p							4-甲氧基苯甲醛 → 羰基加氢自由基	
+mebenzoate	CO	mebenzoate	mebenzoateH	add	mebenzoate__m,mebenzoateH__p							苯甲酸甲酯 → PhC•(OH)OCH₃	
+guaiacol	Ar	guaiacol	guaiacolH	add	guaiacol__m,guaiacolH__p							愈创木酚 → 对位加氢自由基	
+phnhoh	NO	phnhoh	phnh,h2o	cleave								苯基羟胺 → PhNH• + H₂O	breaks N-O
+azoxybenzene	NO	azoxybenzene	azoxyH	add	azoxybenzene__m,azoxyH__p							氧化偶氮苯 → PhN(OH)–N•Ph	
+quinaldine	Het	quinaldine	quinaldineH	add	quinaldine__m,quinaldineH__p							喹哪啶 → N–H 自由基	
+isoquinoline	Het	isoquinoline	isoquinH	add	isoquinoline__m,isoquinH__p							异喹啉 → N–H 自由基	
+acridine_N	Het	acridine	acridineHN	add	acridine__m,acridineHN__p							吖啶 → N–H 自由基	
+acridine_C9	Het	acridine	acridineHC	add	acridine__m,acridineHC__p							吖啶 → C9–H 加合自由基	
+bipy44	Het	bipy44	bipy44H	add	bipy44__m,bipy44H__p							4,4′-联吡啶 → N–H 自由基	
+uracil	Het	uracil	uracilH	add	uracil__m,uracilH__p							尿嘧啶 → C5 加氢、C6 自由基	
+lumiflavin	Het	lumiflavin	flavinH	add	lumiflavin__m,flavinH__p							光黄素 → 中性黄素半醌（N5–H）	
+chloranil	Q	chloranil	chloranilH	add	chloranil__m,chloranilH__p							四氯苯醌 → 半醌	
+rad_chloranilH	ref	chloranilH	chloranilH2	add	chloranilH__m,chloranilH2__p							四氯半醌 → 四氯氢醌	average of the two steps measured: 68.9 kcal/mol
+ddq	Q	ddq	ddqH	add	ddq__m,ddqH__p							DDQ → 半醌	
+rad_ddqH	ref	ddqH	ddqH2	add	ddqH__m,ddqH2__p							DDQ 半醌 → DDQH₂	average of the two steps measured: 73.3 kcal/mol
+menadione	Q	menadione	menadioneH	add	menadione__m,menadioneH__p							甲萘醌 → 半醌	
+rad_menadioneH	ref	menadioneH	menadioneH2	add	menadioneH__m,menadioneH2__p	0.77						甲萘半醌 → 甲萘氢醌	average of the two steps measured: 62.4 kcal/mol
+pq	Q	pq	pqH	add	pq__m,pqH__p							9,10-菲醌 → 半醌	
+rad_pqH	ref	pqH	pqH2	add	pqH__m,pqH2__p							菲半醌 → 9,10-菲二酚	average of the two steps measured: 62.2 kcal/mol
+aqs	Q	aqs	aqsH	add								蒽醌-2-磺酸根 → 半醌	anion on both sides
+mb	Het	mb	mbH	add								亚甲基蓝 → N–H 自由基阳离子	cation
+bna	Het	bna	bnaH	add								1-苄基烟酰胺 → C4–H 自由基阳离子	cation; 24.7 kcal/mol in acetonitrile
+meacridinium	Het	meacridinium	acrh2p	add								10-甲基吖啶鎓 → AcrH₂•⁺	cation; 34.3 kcal/mol in acetonitrile
+pc	CO	pc	pcH	add	pc__m,pcH__p							碳酸丙烯酯 → 羰基加氢自由基	
+ec	CO	ec	ecH	add	ec__m,ecH__p							碳酸乙烯酯 → 羰基加氢自由基	
+nmp	CO	nmp	nmpH	add	nmp__m,nmpH__p							NMP → 羰基加氢自由基	
+anilinium	Hp	anilinium	aniliniumH	add								苯胺鎓 → 对位加氢自由基阳离子	cation
+iminium_C	Hp	iminium	ch2nh3p	add								CH₂=NH₂⁺ → •CH₂NH₃⁺	cation
+iminium_N	Hp	iminium	menh2p	add								CH₂=NH₂⁺ → CH₃NH₂•⁺	cation
+nh3oh	Hp	nh3oh	nh3rad,h2o	cleave								NH₃OH⁺ → NH₃•⁺ + H₂O	cation; breaks N-O
+n2h5	Hp	n2h5	nh4,nh2	cleave								N₂H₅⁺ → NH₄⁺ + •NH₂	cation; breaks N-N
+quinoxalinium	Hp	quinoxalinium	quinoxH2	add								喹喔啉鎓 → 1,4-二氢喹喔啉自由基阳离子	cation
+acridinium	Hp	acridinium	acridineH2	add								吖啶鎓 → 9,10-二氢吖啶自由基阳离子	cation
+phenazinium	Hp	phenazinium	phenazineH2	add								吩嗪鎓 → 5,10-二氢吩嗪自由基阳离子	cation
+bipy44Hp	Hp	bipy44Hp	bipy44H2	add								质子化的 4,4′-联吡啶 → 自由基阳离子	cation
